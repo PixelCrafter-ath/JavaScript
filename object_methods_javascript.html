@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Object Methods</h1>
+    <script>
+    let userDetails = {
+        name:"anil sidhu",
+        age:21,
+        city:"kop",
+        greet:function(){
+        //  console.log("Hello User how are U ?");
+          //if u have to written 
+          return "Hello" +this.name+ " , how are u ?"
+        },
+        hello:function(){
+            // return"hello "+ this.name + ",how are u ? this is "+ from ;
+           // similar to above one in reduce from
+            return this.greet()+"this is "+from;
+        }
+    }
+    console.log(userDetails.hello("peter"));
+    // console.log(userDetails.name);
+    // console.log(userDetails.greet());
+    </script>
+</body>
+</html>
