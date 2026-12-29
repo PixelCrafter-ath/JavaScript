@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Add and Display Object Data on UI</h1>
+     <input type="text" id="key" placeholder="enter key">
+     <input type="text" id="value" placeholder="enter value">
+     <button onclick="addNewData()"> Add New data </button>
+    <ul id="user-UL">
+
+
+    </ul>
+    <script>
+     let userDetails={
+        name:"Anil Sidhu",
+        emial:"anil@sidhu21.com",
+        city:"kolhapur"
+     }
+    function displayObjectData(){
+        let userEl = document.getElementById('user-UL');
+        userEl.innerHTML="";
+        for(let key of userDetails){
+            userEl.innerHTML+="<li>"+key+"is"+userDetails[key]+"</li>"
+        }
+    }
+    function addNewData(){
+        let key = document.getElementById('key').value;
+        let value = document.getElementById('key').value;
+        console.log(key,value);
+
+        userDetails[key]= value
+        console.log(userDetails);
+    }
+    displayObjectData()
+    </script>
+</body>
+</html>
