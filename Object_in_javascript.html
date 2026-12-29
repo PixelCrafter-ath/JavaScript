@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object JavaScript</title>
+</head>
+<body>
+    <h1> Object in JavaScript</h1>
+    <script>
+        let userDetails={
+            name:"anil",
+            age:21,
+            city:"mumbai",
+            address:{
+                houseNo:111,
+                sector:20,
+                city:"godgaon"
+            }
+        }
+
+        //access the specific key send in parameters
+        let key = "age"
+        // console.log(userDetails[key]);
+        // console.log(userDetails["age"]);
+        // console.log(userDetails.city);
+ 
+
+        userDetails.name="anil siddhu"
+        console.log(userDetails.name);
+
+        //add email id in object 
+        userDetails.email="anil@234.com"
+        console.log(userDetails.email);
+
+        //delete from object 
+        delete userDetails.city
+        console.log(userDetails);
+
+        //using for loop 
+        for(let key in userDetails){
+            console.log(userDetails[key]);
+        }
+
+        //access undar wala object 
+        console.log(userDetails.address);
+    </script>
+</body>
+</html>
