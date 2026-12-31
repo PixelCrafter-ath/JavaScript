@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Arrow Function </h1>
+    <script>
+    //    const add = ()=>{
+        // return 2+2
+        // console.log(2+2);
+        
+    //    }
+
+    // const adding = (a,b)=> a+b;
+    // console.log(adding("abc",200));
+
+
+    const add  =(a,b)=>{
+        if(typeof a =="number" && typeof b=="number"){
+            return a+b
+        }
+        else{
+            return "not a valid input"
+        }
+    }
+    console.log(add("abc",300,200));
+
+
+    // do not need of bracec () condition if we have single parameter remove braces 
+    // const square =num=> num*num;
+    // console.log(square(20));
+    
+
+
+    // const user=()=>({
+    //     name:"anil sidhu"
+    // })
+    // console.log(user());
+
+    function getAll(){
+        console.log(arguments);
+    }
+    getAll("green","apple","sunday")
+
+
+    //arguement cannot bbe used in arrow function
+    const getAll=()=>{
+        console.log(arguments);
+    }
+    
+    
+
+    </script>
+</body>
+</html>
