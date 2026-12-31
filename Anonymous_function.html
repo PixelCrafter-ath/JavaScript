@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Anonymous function </h1>
+    <script>
+     const add  = function(){
+       return 2+2;
+    }
+    // add()
+
+    //anonymous function is used to create callback function
+    function operations(fun){
+        console.log(fun());
+
+    }
+    operations(add)
+
+    const Ontime = function(){
+        console.log("time are aclles");
+    }
+    // setTimeout(() =>{
+    //     console.log("set timeout");
+    // } ,2000 );
+
+    setTimeout(Ontime,2000);
+    </script>
+</body>
+</html>
