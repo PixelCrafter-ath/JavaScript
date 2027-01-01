@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Callback Function</h1>
+    <script>
+        function greet(name,callback){
+            console.log("hello",name);
+            callback(name) // pass parameter to callback function
+
+        }
+        // greet("Anil");
+        // function bye(Username){
+        //     console.log("good bye",Username);
+        // }
+        // greet("Anil",function(Username){
+        //     console.log("good bye",Username);
+        // })
+
+
+        // setTimeout(()=>{
+        //     console.log("hello");
+        // },2000);
+
+        function callbackFun(){
+            console.log("hello");
+        }
+        setTimeout(callbackFun,2000);
+
+        const arrayCallback=(item)=>{
+            console.log(item);
+        }
+       let data =["Anil","sidhhu","sagar"];
+       data.forEach(arrayCallback);
+
+      // callback function ke sath api call set karna exp
+       function makeAPICall(backback){
+        setTimeout(()=>{
+            console.log("hello");
+            const user={
+                name:"anil",
+                channel:"code step by step"
+            }
+            backback(data)
+        },2000);
+       }
+       function handelData(data){
+        console.log(data);
+       }
+       makeAPICall(handelData)
+    </script>
+
+</body>
+</html>
