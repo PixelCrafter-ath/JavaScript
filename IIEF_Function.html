@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> IIFE Function</h1>
+    <script>
+
+        var fruitName = "Mango";
+        console.log(fruitName);
+        // IIFE Function we do not need to call function it works like script
+        (function(){
+        var fruitName = "Mango";
+        console.log(fruitName);
+        })()
+        
+
+        // normal function 
+        function fruit(){
+            var fruitName = "mango";
+            console.log(fruitName);
+        }
+        fruit();
+
+        // parameter and argument in IIFE function
+        (function (color){
+            console.log(color);
+        })("green")
+
+        (()=>{
+            let fruit="banana";
+            console.log(fruit);
+        })("red")
+
+
+        // value la return pn karu shktoy and store p karta yety 
+        const store =(()=>{
+            return 2*2
+        })()
+        console.log(store);
+
+        const counter= (()=>{
+            var count=0;
+            return{
+                increment:function(){
+                    count++;
+                    console.log(count);
+                },
+                decrement:function(){
+                    count--;
+                    console.log(count);
+                }
+            }
+        })();
+        console.log(counter.increment());
+        counter.increment();
+        console.log(counter.count);
+
+    </script>
+</body>
+</html>
