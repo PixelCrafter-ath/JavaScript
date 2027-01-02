@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Function Curring</h1>
+    <button onclick="watchoutput()">Click</button>
+    <script>
+        //normal function
+        // function add(a,b){
+        //     return a+b;
+        // }
+        // console.log(add(10,20));
+
+        function add(a){
+            return function(b){
+                return a+b;
+            }
+        }
+        // console.log(add(10)(100));
+        let out =add(10);
+        function watchoutput(b){
+            console.log(out(b));
+        }
+
+        function logs(level){
+            return function(msg){
+                return "Info:"+level+",msg:"+msg;
+            }
+        }
+      console.log(logs("login")("user logged in successfully")) 
+    </script>
+</body>
+</html>
